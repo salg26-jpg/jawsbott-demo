@@ -1,7 +1,7 @@
 {
-  "name": "jawsbott",
+  "name": "jawsbott Inbox",
   "short_name": "jawsbott",
-  "description": "AI intake + booking demo",
+  "description": "Track briefs, deposits & bookings",
   "start_url": "/jawsbott-demo/",
   "scope": "/jawsbott-demo/",
   "display": "standalone",
