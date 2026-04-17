@@ -5,13 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>jawsbott · AI intake + booking</title>
 <meta name="description" content="jawsbott — AI-powered intake, quoting, deposits & booking for service businesses. Live interactive demo.">
+<meta name="theme-color" content="#26215C">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="jawsbott">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.svg">
 <meta property="og:title" content="jawsbott · AI intake + booking">
 <meta property="og:description" content="AI-powered intake, quoting, deposits & booking. See it in action.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="jawsbott · AI intake + booking">
 <meta name="twitter:description" content="AI-powered intake, quoting, deposits & booking. See it in action.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2326215C'/><text x='16' y='24' text-anchor='middle' font-family='Brush Script MT,cursive' font-size='22' fill='%23EEEDFE'>j</text></svg>">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { height: 100%; }
@@ -1294,6 +1300,18 @@ function start() {
 
 document.getElementById('reset').onclick = start;
 start();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('sw.js').catch(function() {});
+  });
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('sw.js').catch(function() {});
+  });
+}
 </script>
 </body>
 </html>
